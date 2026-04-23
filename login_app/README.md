@@ -1,17 +1,19 @@
-# login_app
+# App Flutter con login
 
-A new Flutter project.
+Aplicación Flutter con login, almacenamiento de datos en `SharedPreferences`, formulario en Home, menú lateral y alertas.  
+Proyecto académico completo y funcional, desarrollado para cumplir los requisitos solicitados.
 
-## Getting Started
+## Características principales
+- Login de usuario
+- Almacenamiento de datos con `SharedPreferences`
+- Formulario en pantalla Home
+- Menú lateral de navegación
+- Alertas y validaciones
 
-This project is a starting point for a Flutter application.
+## Instalación y ejecución
+1. Clonar el repositorio:
+   ```bash
+   git clone https://github.com/myvalledupar-art/App-Flutter-con-login.git
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Autor 
+cHristian Angelone Hernandez, estudiante de Ingeniria de Software 6to semestre. Proyecto como entrega academica y de aprendizaje visto en la unidad curzada...
